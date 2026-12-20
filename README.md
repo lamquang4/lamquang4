@@ -1,7 +1,7 @@
 <h1 align="center">Hi there, I'm Lâm Diệu Quang 👋</h1>
 
 <p align="center">
-I focus on frontend development with a full-stack background. I care about writing clean, maintainable, high-performance code. I use AI to support development and problem-solving, and I'm always ready to learn newnew languages and tools.
+I focus on frontend development with a full-stack background. I care about writing clean, maintainable, high-performance code. I use AI to support development and problem-solving, and I'm always ready to learn new languages and tools.
 </p>
 
 <h2 align="center">
